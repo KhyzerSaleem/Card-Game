@@ -1,14 +1,23 @@
 {
+  "id": "/",
   "name": "Remember Cards",
-  "short_name": "Remember Cards",
+  "short_name": "Cards",
   "description": "Track which playing cards are still in the deck during your game.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
+  "display_override": ["standalone", "browser"],
   "orientation": "portrait-primary",
   "background_color": "#020617",
   "theme_color": "#020617",
+  "lang": "en",
   "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
     {
       "src": "/pwa-192.png",
       "sizes": "192x192",
@@ -19,7 +28,13 @@
       "src": "/pwa-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
